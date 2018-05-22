@@ -49,9 +49,10 @@ Muita atenção: é preciso guardar todos os comprovantes, e naquilo que for pos
 
 
 # E o Medicare?
-No Medicare nada muda. Porém, tanto para TFN quanto para ABN, você terá uma cobrança adicional (Medicare surcharge) caso possua renda acima de ??? e não possua seguro privado de saúde. 
+No Medicare nada muda. Porém, tanto para TFN quanto para ABN, você terá uma cobrança adicional chamada Medicare surcharge caso possua renda acima de ??? (a verificar) e não possua seguro privado de saúde. 
 
 
+# Ajude a melhorar este wiki com sugestões e dúvidas :-)
 
 
 
