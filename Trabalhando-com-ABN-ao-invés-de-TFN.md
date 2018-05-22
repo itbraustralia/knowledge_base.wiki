@@ -7,12 +7,13 @@ Para fins de facilitação do entendimento, os seguintes termos devem ser compre
 * **ABN Company**: 
 * **base de cálculo**: o valor utilizado como base para cálculo do imposto a ser pago.
 
+Enquanto não compilamos em português as diferenças essenciais entre os tipos de ABN, favor consultar este [link](https://www.business.gov.au/info/plan-and-start/start-your-business/business-structure/change-business-structure/sole-trader-to-a-company/difference-between-a-sole-trader-and-a-company).
 ***
 
 # Vantagens de se trabalhar com ABN:
 
 1. Pagar a quantia que quiser para seu próprio fundo de superannuation:
-   * Em todo depósito na sua conta de superannuation uma taxa de 15% é cobrada pelo governo. É imporante tentar equacionar essa quantia, uma vez que, pagando, você pode deduzir o valor deste investimento da báse de cálculo de imposto. Exemplo: se sua receita anual for 100K e forem investidos 10K no super, a base de cálculo para fins de imposto de renda passará a ser de 90K. 
+   * Em todo depósito na sua conta de superannuation uma taxa de 15% é cobrada pelo governo. É importante tentar otimizar essa quantia, uma vez que, pagando, você pode deduzir o valor deste investimento da báse de cálculo de imposto. Exemplo: se sua receita anual for 100K e forem investidos 10K no super, a base de cálculo para fins de imposto de renda passará a ser de 90K. 
 
 2. Custos que podem ser declarados a fim de reduzir a base de cálculo do imposto:
    * equipamentos de qualquer natureza necessários na realização da atividade (no nosso caso, computadores, tablets, smartphones, impressoras, etc)
@@ -33,6 +34,8 @@ Para fins de facilitação do entendimento, os seguintes termos devem ser compre
    * Exemplo 1: receita de 100K, compra de carro cujo valor seja 20K: a base de cálculo para imposto será de 80K. A grosso modo, o carro sairá por aproximadamente 13K, pois serão economizados 7K em impostos pois a base de cálculo, que era de 100K, passou a ser de 80K.
    * Exemplo 2: receita de 100K, compra de computador de 3K, base de cálculo = 97K.
    * Exemplo 3: receita de 100K, compra de carro de 20K e computador de 3K, base de cálculo = 77K.
+
+Muita atenção: é preciso guardar todos os comprovantes, e naquilo que for possível, informar seu ABN para a emissão da invoice.
 
 3. Dividir a receita do ABN entre a própria empresa e o proprietário, a fim de não alcançar as faixas superiores de impostos. Exemplo: suponhamos uma receita de 150K. Caso o imposto seja pago todo pela empresa (sem pagamento de salário ao proprietário), serão devidos 41K. Mas caso a empresa pague 75K para o proprietário, cada uma das partes pagará 17.5K, ou 35K no total. Uma economia de 6K.
 
